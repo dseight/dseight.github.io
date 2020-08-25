@@ -1,0 +1,16 @@
+baseURL = "http://dseight.com/"
+languageCode = "en-us"
+title = "dseight"
+theme = "book"
+
+[markup]
+
+  [markup.highlight]
+  style = "xcode"
+
+[taxonomies]
+tag = "tags"
+
+[params]
+BookSection = 'projects'
+BookSearch = false
