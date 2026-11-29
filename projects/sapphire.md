@@ -6,8 +6,8 @@ Sapphire is a companion for [Sketch] app. It was built to let you preview design
 
 Currently it has very limited functionality and no prototypying support.
 
-- Repo: https://github.com/dseight/sapphire
-- Latest release: https://github.com/dseight/sapphire/releases/latest
+- Repo: <https://github.com/dseight/sapphire>
+- Latest release: <https://github.com/dseight/sapphire/releases/latest>
 
 
 [Sketch]: https://www.sketch.com

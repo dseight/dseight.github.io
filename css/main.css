@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+}
+
+.menu-btn {
+    display: none;
+}
+
+aside {
+    background: #f4f4f5;
+    padding: 1rem;
+}
+
+main {
+    padding: 1rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto 1fr;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    aside {
+        display: none;
+    }
+
+    aside.open {
+        display: block;
+    }
+
+    main {
+        grid-row: 3;
+    }
+}
+

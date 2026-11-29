@@ -1,3 +1,7 @@
 site:
   title: "dseight"
   base_url: "http://dseight.com"
+
+pages:
+  default:
+    layout: default.liquid

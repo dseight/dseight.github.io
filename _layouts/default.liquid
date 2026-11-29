@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    {% include "head.liquid" %}
+</head>
+<body>
+    <button class="menu-btn"
+        onclick="document.querySelector('aside').classList.toggle('open')">Menu</button>
+    <aside>
+        {% include "sidebar.liquid" %}
+    </aside>
+    <main>
+        {{ page.content }}
+    </main>
+</body>
+</html>
