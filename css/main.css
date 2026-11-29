@@ -6,9 +6,16 @@ body {
 
 .menu-btn {
     display: none;
+    anchor-name: --menu-btn;
 }
 
 aside {
+    display: block;
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    border: 0;
     background: #f4f4f5;
     padding: 1rem;
 }
@@ -32,16 +39,15 @@ img {
         display: block;
     }
 
-    aside {
+    aside:not(:popover-open) {
         display: none;
     }
 
-    aside.open {
-        display: block;
-    }
-
-    main {
-        grid-row: 3;
+    aside:popover-open {
+        position: fixed;
+        position-anchor: --menu-btn;
+        inset: anchor(bottom) 0 auto 0;
+        width: auto;
     }
 }
 

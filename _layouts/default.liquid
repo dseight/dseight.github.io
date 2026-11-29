@@ -5,9 +5,8 @@
     {% include "head.liquid" %}
 </head>
 <body>
-    <button class="menu-btn"
-        onclick="document.querySelector('aside').classList.toggle('open')">Menu</button>
-    <aside>
+    <button class="menu-btn" popovertarget="sidebar">Menu</button>
+    <aside id="sidebar" popover>
         {% include "sidebar.liquid" %}
     </aside>
     <main>
