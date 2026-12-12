@@ -1,0 +1,12 @@
+<ul>
+    {% for item in site.data.nav %}
+        <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+        {% if item.pages %}
+            <ul>
+                {% for page in item.pages %}
+                    <li><a href="{{ item.url | append: page.url }}">{{ page.title }}</a></li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    {% endfor %}
+</ul>

@@ -1,0 +1,9 @@
+- title: Home
+  url: /
+- title: Projects
+  url: /projects
+  pages:
+    - title: Sailfish Design Kit
+      url: /sailfish-design-kit.html
+    - title: Sapphire
+      url: /sapphire.html
