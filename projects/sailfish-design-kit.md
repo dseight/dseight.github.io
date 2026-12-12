@@ -8,5 +8,5 @@ Sample of _some_ components:
 
 Sailfish version of Source Sans Pro Light font is required for proper look. The font is distributed under the [SIL Open Font License, Version 1.1](/download/projects/sailfish-design-kit/SailSansPro-LICENSE.txt).
 
-<a href="/download/projects/sailfish-design-kit/Sailfish%20Design%20Kit.sketch" class="book-btn">Download for Sketch</a>
-<a href="/download/projects/sailfish-design-kit/SailSansPro-Light.ttf" class="book-btn">Download Font</a>
+- [Download for Sketch](/download/projects/sailfish-design-kit/Sailfish%20Design%20Kit.sketch)
+- [Download Font](/download/projects/sailfish-design-kit/SailSansPro-Light.ttf)
