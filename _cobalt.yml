@@ -1,3 +1,6 @@
+ignore:
+  - README.md
+
 site:
   title: "dseight"
   base_url: "http://dseight.com"
