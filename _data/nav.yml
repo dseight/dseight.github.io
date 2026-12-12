@@ -1,7 +1,9 @@
 - title: Home
   url: /
+  link: true
 - title: Projects
   url: /projects
+  link: false
   pages:
     - title: Sailfish Design Kit
       url: /sailfish-design-kit.html
