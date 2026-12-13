@@ -1,7 +1,8 @@
 body {
-    margin: 0;
+    margin: 0 auto;
     display: grid;
     grid-template-columns: 320px minmax(0, 1fr);
+    max-width: 64em;
 }
 
 .menu-btn {
@@ -16,12 +17,12 @@ aside {
     height: auto;
     margin: 0;
     border: 0;
-    background: #f4f4f5;
-    padding: 1rem;
+    border-right: 1px solid #e4e4e7;
+    padding: 1rem 0.5rem;
 }
 
 main {
-    padding: 1rem;
+    padding: 0rem 2rem;
 }
 
 img {
@@ -29,10 +30,14 @@ img {
     height: auto;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 64em) {
     body {
         grid-template-columns: 1fr;
         grid-template-rows: auto 1fr;
+    }
+
+    main {
+        padding: 0rem 0.6rem;
     }
 
     .menu-btn {
@@ -48,6 +53,9 @@ img {
         position-anchor: --menu-btn;
         inset: anchor(bottom) 0 auto 0;
         width: auto;
+        border-right: 0;
+        border-bottom: 1px solid #e4e4e7;
+        background: #fafafa;
     }
 }
 
