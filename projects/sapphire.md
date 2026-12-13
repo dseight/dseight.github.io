@@ -1,3 +1,7 @@
+---
+permalink: /projects/sapphire
+---
+
 # Sapphire
 
 Sapphire is a companion for [Sketch] app. It was built to let you preview designs from the Mac on your Sailfish OS devices over Wi-Fi.

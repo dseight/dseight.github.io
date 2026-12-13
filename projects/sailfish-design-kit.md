@@ -1,3 +1,7 @@
+---
+permalink: /projects/sailfish-design-kit
+---
+
 # Sailfish Design Kit
 
 This kit contains collection of Sailfish OS components and some screens from the OS. You can use it to simplify your design or mock-up process. There is support of both dark and light color schemes.
